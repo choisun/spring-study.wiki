@@ -1,7 +1,7 @@
 # Spring 시작하기
 
 ### 기본개념
-[https://www.slideshare.net/hanmomhanda/spring-mvc-fullflow](링크)
+[링크](https://www.slideshare.net/hanmomhanda/spring-mvc-fullflow)
 
 ### 설치
 
