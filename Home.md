@@ -34,3 +34,14 @@
 ![](http://cfile28.uf.tistory.com/image/24636835551216741514B9)
  - @Controller - 서버가 시작할 때 RequestMappingHadlerMapping에 의해서 자동으로 등록
  - InternalresourceViewResolver - 접두사, 접미사 연결해서 jsp 파일 리턴
+
+### Maven
+ - pom.xml - 프로젝트의 root에 존재하는 xml파일. 프로젝트에 대한 정보 및 dependency 등을 기술하여 관리
+
+# TODO
+* intercepter / filter
+* tiles
+* db
+* api
+* spring-batch
+* maven
