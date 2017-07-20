@@ -18,8 +18,19 @@
  - Maven 관련 파일
 
 ### 구조 설명
- - web.xml - 설정을 위한 설정 파일
+ - web.xml - 설정을 위한 설정 파일. was가 구동될 때, WEB0INF 디렉토리에 존재하는 web.xml을 읽고 웹 어플리케이션 설정을 구성
 
-> Dispatcher Servlet - 클라이언트 요청을 핸들링하기 위해 앞단에서 컨트롤
-> ㅋㅋㅋ
-> init-param - 초기화 파라미터 설정
+> * Dispatcher Servlet - 클라이언트 요청을 핸들링하기 위해 앞단에서
+> * init-param - 초기화 파라미터 설정
+
+ - servlet-context.xml - 서블릿 관련 설정
+
+> * annotation-driven - 어노테이션 기반
+> * resource - static 디렉토리 매핑
+> * ViewResolver - prefix, suffix (tiles 사용)
+> * base-package - bean을 일일이 선언하지 않고 어노테이션으로 인식하게 함
+
+### 동작 원리
+![](http://cfile28.uf.tistory.com/image/24636835551216741514B9)
+ - @Controller - 서버가 시작할 때 RequestMappingHadlerMapping에 의해서 자동으로 등록
+ - InternalresourceViewResolver - 접두사, 접미사 연결해서 jsp 파일 리턴
