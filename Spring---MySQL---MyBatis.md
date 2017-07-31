@@ -53,3 +53,8 @@
 	<constructor-arg ref="sqlSessionFactory" />
 </bean>
 ```
+
+
+> **today's error:**
+> - @Autowired를 이용했는데 계속 에러 발생.
+> - mysql-connector-java 6.0.x 버전 사용 -> 타임존 에러
