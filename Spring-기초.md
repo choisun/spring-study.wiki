@@ -48,3 +48,5 @@
 * api
 * spring-batch
 * maven
+* DI/AOP
+* Transaction/logging
