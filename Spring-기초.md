@@ -53,7 +53,27 @@
 	</mvc:interceptor>
 </mvc:interceptors>
 ```
+### 2. interceptor 정의
+```java
+public class HomeInterceptor extends HandlerInterceptorAdapter {
 
+	public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler)
+			throws Exception {
+
+		System.out.println("TestInterceptor{preHandle}............................................ start");
+		return true;
+
+	}
+
+	public void postHandle(HttpServletRequest request, HttpServletResponse response, Object handler,
+			ModelAndView modelAndView) throws Exception {
+
+		System.out.println("TestInterceptor{postHandle}............................................ end");
+
+	}
+
+}
+```
 
 
 # TODO
