@@ -42,7 +42,17 @@
  - pom.xml - 프로젝트의 root에 존재하는 xml파일. 프로젝트에 대한 정보 및 dependency 등을 기술하여 관리
 
 # Interceptor
-
+### 1. interceptor 설정
+```xml
+<mvc:annotation-driven/>
+<mvc:interceptors>
+	<mvc:interceptor>
+		<mvc:mapping path="/data/**" />
+		<mvc:exclude-mapping path="/data/dbtest.do" />
+		<bean class="com.interpark.springstudy.interceptors.HomeInterceptor" />
+	</mvc:interceptor>
+</mvc:interceptors>
+```
 
 
 
