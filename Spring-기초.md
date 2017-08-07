@@ -75,6 +75,8 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 }
 ```
 
+# DI
+* type 기준 매핑이 먼저이고, 같은 type을 구현한 여러 개의 클래스가 있다면 그 때 bean id로 구분해서 매핑시킨다.
 
 # TODO
 * intercepter / filter
