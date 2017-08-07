@@ -85,3 +85,4 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 * maven
 * DI/AOP
 * Transaction/logging
+* junit
