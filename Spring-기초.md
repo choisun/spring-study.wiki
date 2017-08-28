@@ -85,13 +85,25 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 * Spring AOP는 Proxy 기반이다
 * Spring AOP는 runtime 기반이다
 
-| | |
-| ------ | ------ |
-| Aspect | |
-| Advisor| |
-| Advice| |
-| Pointcut| |
-| Joinpoint| |
+## 용어 정리
+### PointCut
+* Aspect 적용 위치 지정자, target class의 target method 지정자 (토비: 메소드 선정 알고리즘)
+* [public] void [com.interpark.springstudy.aop.step2.Boy.]housework()[throws Exception]
+
+### Joinpoint
+* Aspect 적용 가능한 모든 지점 (pointcut의 후보가 되는 모든 method)
+* 좁은 의미의 JoinPoint는 호출된 객체의 method
+
+### Advice
+* pointcut에 **언제, 무엇을** 적용할 지를 정의한 method (토비: 타겟 객체의 타겟 메서드에 적용될 부가 기능)
+
+### Aspect
+* Advice들(언제, 무엇을) + Pointcut들(어디에)
+* housework() 시작전에 before()를 실행해라
+
+### Advisor
+* 한개의 Advice + 한개의 Pointcut
+
 
 # TODO
 * intercepter / filter
