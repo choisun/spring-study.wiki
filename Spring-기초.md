@@ -79,8 +79,16 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 * type 기준 매핑이 먼저이고, 같은 type을 구현한 여러 개의 클래스가 있다면 그 때 bean id로 구분해서 매핑시킨다.
 
 # AOP
+* Spring DI가 의존성에 대한 주입이라면 Spring AOP는 로직 주입
 * bean이 설정되는 이유는 객체의 생성을 스프링 프레임워크가 관여하기 위한 필수조건
-- boy, girl: AOP의 대상 / myAspect: AOP의 Aspect
+* Spring AOP는 interface 기반이다
+* Spring AOP는 Proxy 기반이다
+* Spring AOP는 runtime 기반이다
+| Aspect | |
+| Advisor| |
+| Advice| |
+| Pointcut| |
+| Joinpoint| |
 
 # TODO
 * intercepter / filter
