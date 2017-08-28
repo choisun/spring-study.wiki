@@ -84,6 +84,9 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 * Spring AOP는 interface 기반이다
 * Spring AOP는 Proxy 기반이다
 * Spring AOP는 runtime 기반이다
+
+| | |
+| ------ | ------ |
 | Aspect | |
 | Advisor| |
 | Advice| |
