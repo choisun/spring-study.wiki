@@ -106,12 +106,13 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 
 
 # TODO
-* intercepter / filter
+* ~~intercepter / filter~~
 * tiles
-* db
+* ~~db~~
 * api
 * spring-batch
-* maven
-* DI/AOP
+* ~~maven~~
+* ~~DI/AOP~~
 * Transaction/logging
 * junit
+* pull request
