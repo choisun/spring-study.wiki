@@ -104,6 +104,8 @@ public class HomeInterceptor extends HandlerInterceptorAdapter {
 ### Advisor
 * 한개의 Advice + 한개의 Pointcut
 
+### annotation
+* @ResponseBody - 리턴되는 값은 view를 통해서 출력되지 않고 http response body에 직접 쓰임
 
 # TODO
 * ~~intercepter / filter~~
